@@ -1,0 +1,1 @@
+// simulation d'un modification, calcule de la moyenne
